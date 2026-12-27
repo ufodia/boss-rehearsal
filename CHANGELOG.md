@@ -2,6 +2,10 @@
 
 Entries describe source versions, not a hosted-service or package publication.
 
+## Unreleased
+
+- Link the app back to the Selimoglu studio and keep one support link, in the footer.
+
 ## 0.1.0
 
 Initial local video-authoring and practice application:

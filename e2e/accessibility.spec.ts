@@ -48,7 +48,7 @@ test('reflow and keyboard cue editing retain the current control', async ({ page
   await page.keyboard.press('End');
   await page.keyboard.type(' reverse');
   await page.keyboard.press('Shift+Tab');
-  await expect(page.locator('.support-button')).toBeFocused();
+  await expect(page.getByRole('button', { name: 'Save lesson', exact: true })).toBeFocused();
   const title = page.getByRole('textbox', { name: 'Cue title', exact: true });
   await tabTo(page, title);
   await page.keyboard.press('Control+A');
