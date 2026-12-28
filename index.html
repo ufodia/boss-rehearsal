@@ -3,17 +3,71 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Boss Rehearsal: Practice Boss Timing From a Clip</title>
     <meta
       name="description"
-      content="Recognize the tell. Practice the decision. Open source, built by ufodia."
+      content="Drop in a gameplay clip, mark the cues and practice your timing with a key or gamepad. Free and open source. The video stays on your computer."
     />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Selimoglu Idea Foundry" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Boss Rehearsal: Practice Boss Timing From a Clip" />
+    <meta
+      property="og:description"
+      content="Drop in a gameplay clip, mark the cues and practice your timing with a key or gamepad. Free and open source. The video stays on your computer."
+    />
+    <meta property="og:url" content="https://boss-rehearsal.selimoglu.org/" />
+    <meta property="og:image" content="https://boss-rehearsal.selimoglu.org/social-card.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Boss Rehearsal: the tool with its example open" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://boss-rehearsal.selimoglu.org/#site",
+            "name": "Boss Rehearsal",
+            "url": "https://boss-rehearsal.selimoglu.org/",
+            "publisher": { "@id": "https://selimoglu.org/#atelier" }
+          },
+          {
+            "@type": "WebApplication",
+            "@id": "https://selimoglu.org/boss-rehearsal/#app",
+            "name": "Boss Rehearsal",
+            "url": "https://boss-rehearsal.selimoglu.org/",
+            "description": "Boss Rehearsal is a free, open-source browser tool that turns a gameplay recording into a practice drill. You mark up to 32 cues, and it plays the run-up, freezes on the cue and times your key or gamepad press.",
+            "inLanguage": "en",
+            "applicationCategory": "GameApplication",
+            "operatingSystem": "Any, in a web browser",
+            "browserRequirements": "JavaScript",
+            "isAccessibleForFree": true,
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+            "license": "https://github.com/ufodia/boss-rehearsal/blob/main/LICENSE",
+            "screenshot": "https://selimoglu.org/assets/products/boss-rehearsal.webp",
+            "subjectOf": { "@type": "WebPage", "url": "https://selimoglu.org/boss-rehearsal/" },
+            "sameAs": ["https://github.com/ufodia/boss-rehearsal"],
+            "author": {
+              "@type": "Person",
+              "@id": "https://selimoglu.org/#founder",
+              "name": "Yusuf Selimoğlu",
+              "url": "https://selimoglu.org/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "@id": "https://selimoglu.org/#atelier",
+              "name": "Selimoglu Idea Foundry",
+              "url": "https://selimoglu.org/"
+            }
+          }
+        ]
+      }
+    </script>
     <meta name="theme-color" content="#141821" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Boss Rehearsal — Recognize the tell. Practice the decision.</title>
     <link rel="canonical" href="https://boss-rehearsal.selimoglu.org/" />
-    <meta property="og:image" content="https://boss-rehearsal.selimoglu.org/social-preview.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://boss-rehearsal.selimoglu.org/social-preview.png" />
   </head>
   <body>
     <nav class="foundry-bar" aria-label="Selimoglu Idea Foundry">
@@ -32,11 +86,74 @@
             d="M79 4C80 16 84 21 95 22C84 23 80 27 79 40C77 27 74 23 62 22C74 21 77 16 79 4Z"
           /></svg
         >Selimoglu</a
-      ><a href="https://selimoglu.org/#project-boss-rehearsal"
+      ><a href="https://selimoglu.org/boss-rehearsal/"
         ><span aria-hidden="true">←</span> Back to the studio</a
       >
     </nav>
-    <div id="app"></div>
+    <div id="app">
+      <div class="foundry-start">
+        <h1>Practice a boss fight from your own recording</h1>
+        <p>
+          Drop in a gameplay clip, mark the cues and practice your timing with a key or gamepad.
+          Free and open source. The video stays on your computer.
+        </p>
+        <noscript
+          ><p>
+            This tool needs JavaScript. You can still read
+            <a href="https://selimoglu.org/boss-rehearsal/">How Boss Rehearsal works</a>
+          </p></noscript
+        >
+      </div>
+    </div>
+    <aside class="foundry-about" aria-labelledby="foundry-about-title">
+      <div>
+        <div>
+          <h2 id="foundry-about-title">About Boss Rehearsal</h2>
+          <p>
+            Boss Rehearsal is a free, open-source browser tool that turns a gameplay recording into
+            a practice drill. You mark up to 32 cues, and it plays the run-up, freezes on the cue
+            and times your key or gamepad press.
+          </p>
+          <dl>
+            <div>
+              <dt>Takes</dt>
+              <dd>MP4 or WebM up to 80 MB</dd>
+            </div>
+            <div>
+              <dt>Gives back</dt>
+              <dd>Lesson file, stand-alone HTML trainer, results as JSON</dd>
+            </div>
+            <div>
+              <dt>Runs in</dt>
+              <dd>Your browser, no account</dd>
+            </div>
+            <div>
+              <dt>Price</dt>
+              <dd>Free, MIT licence</dd>
+            </div>
+          </dl>
+        </div>
+        <div>
+          <h3>What it leaves to you</h3>
+          <ul>
+            <li>You mark the cues yourself. It does not find them in the video.</li>
+            <li>It measures this drill. It does not show that your play in the game improves.</li>
+            <li>Whether a clip or a gamepad works depends on your browser and hardware.</li>
+            <li>
+              A downloaded trainer contains the whole clip, with its sound and anything visible in
+              it.
+            </li>
+          </ul>
+          <p>The video stays on your computer. The tool does not connect to the game.</p>
+        </div>
+        <nav aria-label="About Boss Rehearsal">
+          <a href="https://selimoglu.org/boss-rehearsal/">How Boss Rehearsal works</a
+          ><a href="https://github.com/ufodia/boss-rehearsal">Source code</a
+          ><a href="https://selimoglu.org/#work">All 11 tools</a
+          ><a href="https://selimoglu.org/tr/boss-rehearsal/" hreflang="tr" lang="tr">Türkçe</a>
+        </nav>
+      </div>
+    </aside>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
