@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://boss-rehearsal.vercel.app/sitemap.xml
+Sitemap: https://boss-rehearsal.selimoglu.org/sitemap.xml

@@ -13,7 +13,7 @@
 
 ![Boss Rehearsal authoring workspace with a video timeline and manually defined practice cues](docs/assets/workspace.png)
 
-[Open the app](https://boss-rehearsal.vercel.app/)
+[Open the app](https://boss-rehearsal.selimoglu.org/)
 
 ## Practice the moment you keep missing
 
